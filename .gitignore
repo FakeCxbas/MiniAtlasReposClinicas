@@ -1,0 +1,17 @@
+# Bases de datos generadas y archivos en bruto (superan el límite de 100 MB de GitHub)
+data/raw/
+data/clinica.db
+data/clinica.db-wal
+data/clinica.db-shm
+
+# Dependencias y compilación de frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python y sistema
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
